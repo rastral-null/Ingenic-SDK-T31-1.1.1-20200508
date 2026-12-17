@@ -1,2 +1,2 @@
-# Ingenic-SDK-T31-1.1.1-20200508
+# Ingenic T31 SDK
 Ingenic-SDK-T31-1.1.1-20200508
